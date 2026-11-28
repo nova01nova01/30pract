@@ -11,12 +11,43 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme._30prac">
+
+        <!-- Главный экран (Landing) -->
+        <activity
+            android:name=".LandingActivity"
+            android:exported="false" />
+
+        <!-- Экран создания игры (ScheduleGame) -->
+        <activity
+            android:name=".ScheduleGameActivity"
+            android:exported="false" />
+
+        <!-- Экран успеха (ДОБАВИЛИ ВОТ СЮДА) -->
+        <activity
+            android:name=".SuccessActivity"
+            android:exported="false" />
+
+        <!-- Экран регистрации -->
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false" />
+
+        <!-- Экран логина -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false" />
+
+        <!-- Экран онбординга -->
+        <activity
+            android:name=".OnboardingActivity"
+            android:exported="false" />
+
+        <!-- Главный экран (Splash) -->
         <activity
             android:name=".MainActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>

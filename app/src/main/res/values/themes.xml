@@ -1,8 +1,10 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
+    <!-- Базовая тема приложения. -->
     <style name="Base.Theme._30prac" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <!-- Делаем статус-бар (верхнюю полоску с часами) белым -->
+        <item name="android:statusBarColor">#FFFFFF</item>
+        <!-- Делаем иконки в статус-баре (часы, батарея) темными, чтобы они были видны на белом фоне -->
+        <item name="android:windowLightStatusBar">true</item>
     </style>
 
     <style name="Theme._30prac" parent="Base.Theme._30prac" />

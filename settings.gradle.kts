@@ -21,3 +21,5 @@ dependencyResolutionManagement {
 
 rootProject.name = "30prac"
 include(":app")
+include(":domain")
+include(":data")
